@@ -1,0 +1,33 @@
+
+job_id,title,company,location,skills,description,experience,apply_link
+1,Python Developer,TCS,Hyderabad,"Python Flask SQL Git","Develop backend applications and REST APIs",Fresher,https://www.tcs.com/careers/india
+2,Data Analyst,Accenture,Bangalore,"Python SQL Excel Power BI Pandas","Analyze datasets and build business dashboards",Fresher,https://www.accenture.com/in-en/careers
+3,Machine Learning Engineer,Google,Hyderabad,"Python Machine Learning Scikit-learn NumPy","Build and evaluate machine learning models",Fresher,https://careers.google.com
+4,AI Engineer,Microsoft,Bangalore,"Python NLP LLM APIs Machine Learning","Develop AI-powered applications and intelligent assistants",Fresher,https://careers.microsoft.com
+5,Software Developer,Infosys,Chennai,"Python Java DSA SQL Git","Develop and maintain software applications",Fresher,https://www.infosys.com/careers
+6,Backend Developer,Amazon,Hyderabad,"Python FastAPI REST APIs PostgreSQL","Build scalable backend services and database integrations",Fresher,https://www.amazon.jobs
+7,Web Developer,Zoho,Remote,"HTML CSS JavaScript React","Develop responsive websites and web applications",Fresher,https://www.zoho.com/careers
+8,Data Scientist,IBM,Bangalore,"Python Pandas NumPy Statistics Machine Learning","Analyze data and develop predictive models",Fresher,https://www.ibm.com/careers
+9,SQL Developer,Oracle,Hyderabad,"SQL MySQL PostgreSQL Database Design","Write queries and manage relational databases",Fresher,https://careers.oracle.com
+10,Full Stack Developer,Flipkart,Remote,"HTML CSS JavaScript Python SQL React","Develop frontend and backend web applications",Fresher,https://www.flipkartcareers.com
+
+11,Java Developer,TCS,Hyderabad,"Java Spring Boot OOP SQL REST APIs","Explore Java development and software engineering opportunities",Fresher,https://www.tcs.com/careers/india
+12,Python Developer,Infosys,Bangalore,"Python Django Flask REST APIs SQL","Explore software development and graduate opportunities",Fresher,https://www.infosys.com/careers
+13,Frontend Developer,Accenture,Hyderabad,"HTML CSS JavaScript React Bootstrap","Explore frontend and application development opportunities",Fresher,https://www.accenture.com/in-en/careers
+14,Power BI Developer,IBM,Bangalore,"Power BI DAX SQL Excel Data Visualization","Explore data analytics and business intelligence opportunities",Fresher,https://www.ibm.com/careers
+15,Data Engineer,Amazon,Hyderabad,"Python SQL ETL Pandas PostgreSQL","Explore data engineering and cloud opportunities",Fresher,https://www.amazon.jobs
+16,Machine Learning Engineer,Microsoft,Bangalore,"Python Machine Learning NumPy Scikit-learn","Explore AI and machine learning opportunities",Fresher,https://careers.microsoft.com
+17,AI Engineer,Google,Bangalore,"Python NLP LLM APIs Machine Learning","Explore AI and software engineering opportunities",Fresher,https://careers.google.com
+18,Software Engineer,Wipro,Hyderabad,"Java Python DSA OOP SQL Git","Explore software engineering and graduate opportunities",Fresher,https://careers.wipro.com
+19,SQL Developer,Oracle,Bangalore,"SQL MySQL PostgreSQL Database Design PL-SQL","Explore database and software development opportunities",Fresher,https://careers.oracle.com
+20,React Developer,Zoho,Chennai,"HTML CSS JavaScript React REST APIs","Explore software and web development opportunities",Fresher,https://www.zoho.com/careers
+21,Cloud Support Associate,HCLTech,Hyderabad,"Python Linux SQL Networking AWS Basics","Explore cloud and technical support opportunities",Fresher,https://www.hcltech.com/careers
+22,QA Automation Engineer,Cognizant,Bangalore,"Python Selenium Java Testing Git","Explore quality engineering and testing opportunities",Fresher,https://careers.cognizant.com
+23,Android Developer,Samsung,Bangalore,"Java Kotlin Android Studio Firebase","Explore mobile software development opportunities",Fresher,https://www.samsung.com/careers
+24,Java Full Stack Developer,Capgemini,Hyderabad,"Java Spring Boot HTML CSS JavaScript MySQL","Explore full stack and application development opportunities",Fresher,https://www.capgemini.com/careers
+25,Computer Vision Engineer,NVIDIA,Bangalore,"Python OpenCV NumPy Deep Learning","Explore AI and computer vision opportunities",Fresher,https://www.nvidia.com/en-us/about-nvidia/careers
+26,Generative AI Developer,Adobe,Bangalore,"Python LLM Prompt Engineering APIs RAG","Explore AI and software engineering opportunities",Fresher,https://careers.adobe.com
+27,Business Analyst,Deloitte,Hyderabad,"Excel SQL Power BI Communication Data Analysis","Explore analytics and consulting opportunities",Fresher,https://www.deloitte.com/global/en/careers
+28,Data Science Intern,Freshworks,Chennai,"Python Statistics Pandas NumPy Machine Learning","Explore data and software opportunities",Fresher,https://www.freshworks.com/company/careers
+29,API Developer,Postman,Bangalore,"Python FastAPI Flask REST APIs PostgreSQL","Explore API platform and software engineering opportunities",Fresher,https://www.postman.com/company/careers
+30,Full Stack Developer,Flipkart,Bangalore,"Python React JavaScript SQL HTML CSS","Explore software engineering opportunities",Fresher,https://www.flipkartcareers.com

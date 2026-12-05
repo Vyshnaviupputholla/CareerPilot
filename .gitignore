@@ -1,0 +1,9 @@
+
+venv/
+.env
+__pycache__/
+*.pyc
+*.db
+.streamlit/secrets.toml
+data/users.json
+test_adzuna.py
